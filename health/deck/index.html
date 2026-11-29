@@ -19,7 +19,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://health.dwellerapp.org/deck/share.jpg">
 
-<link rel="icon" type="image/png" sizes="32x32" href="../../images/icon-32.png">
+<link rel="icon" href="../mockup/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../mockup/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../mockup/icon-192.png">
+<link rel="apple-touch-icon" href="../mockup/apple-touch-icon.png">
 <style>
 @font-face{font-family:"Roboto Condensed";src:url(../../fonts/roboto-condensed-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Roboto Condensed";src:url(../../fonts/roboto-condensed-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
@@ -27,6 +30,8 @@ html,body{margin:0;background:#0e1211;color:#ecebe4;font-family:"Roboto Condense
 .wrap{max-width:1280px;margin:0 auto;padding:18px}
 .top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:14px}
 .top h1{margin:0;font-size:24px}
+.brand{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none}
+.brand img{display:block;width:40px;height:40px;border-radius:8px;flex:none}
 .top h1 b{color:#e0bd45}
 .top .meta{color:#a9b0aa;font-size:17px;margin-left:auto}
 .ctrl{display:flex;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap}
@@ -40,7 +45,7 @@ a{color:#e0bd45}
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><h1>Dweller <b>Health</b> · Medicare Advantage in North Carolina</h1><span class="meta" id="meta"></span></div>
+  <div class="top"><a class="brand" href="../" aria-label="Dweller Health, home"><img src="../mockup/logo-mark.png" width="40" height="40" alt=""></a><h1>Dweller <b>Health</b> · Medicare Advantage in North Carolina</h1><span class="meta" id="meta"></span></div>
   <div id="deck"></div>
   <div class="ctrl">
     <button class="btn" id="prev" aria-label="Previous slide">← Back</button>
