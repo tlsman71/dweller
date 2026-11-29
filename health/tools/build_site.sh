@@ -15,7 +15,7 @@ cp -r health/deck health/drawings health/mockup health/story "$OUT"/
 cp -r fonts images "$OUT"/
 cp health/mockup/index.html "$OUT/index.html"
 # The home page is served from the root, so its icons and logo files go there too.
-cp health/mockup/*.png health/mockup/*.webp "$OUT"/
+cp health/mockup/*.png health/mockup/*.webp health/mockup/favicon.ico "$OUT"/
 find "$OUT" -name 'README.md' -delete
 rm -rf "$OUT/drawings/draft"
 cat > "$OUT/_redirects" <<'R'
