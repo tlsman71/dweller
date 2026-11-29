@@ -5,9 +5,18 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dweller Campaign: your step-by-step guide to running for office</title>
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#04200E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dweller Campaign">
+<meta property="og:title" content="Dweller Campaign: your step-by-step guide to running for office">
+<meta property="og:image" content="https://campaign.dwellerapp.org/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Dweller Campaign logo: a yellow house outline holding a green megaphone and three people, with the words Dweller Campaign">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
@@ -52,10 +61,13 @@ button,select,input,textarea{font:inherit;color:inherit}
 .small{font-size:15px}
 /* Header */
 .top{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;padding:20px 0 6px;border-bottom:3px solid var(--dollar)}
-.brand{display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.brand-mark{flex:none;width:56px;height:56px;border-radius:14px;display:block}
+.brand-name{display:flex;flex-direction:column;min-width:0}
 .brand b{font-size:clamp(26px,3.4vw,32px);color:var(--strong);letter-spacing:-.01em;line-height:1.1}
 .brand b em{font-style:normal;color:var(--accent)}
 .brand span{font-size:15px;color:var(--tagline)}
+@media (max-width:420px){.brand-mark{width:48px;height:48px;border-radius:12px}}
 .prefs{margin-left:auto;display:flex;flex-wrap:wrap;gap:10px;align-items:end}
 .prefs label{display:grid;gap:2px;font-size:13px;color:var(--muted);font-weight:700}
 .prefs select,.pill-btn{min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:16px;cursor:pointer}
@@ -366,7 +378,10 @@ main{display:grid;gap:32px;min-width:0}
 <body>
 <div class="wrap">
 <header class="top">
-  <div class="brand"><b>Dweller <em>Campaign</em></b><span>Your step-by-step guide to running for office</span></div>
+  <div class="brand">
+    <picture><source type="image/webp" srcset="images/logo-mark-56.webp 1x, images/logo-mark-112.webp 2x, images/logo-mark-168.webp 3x"><img class="brand-mark" src="images/logo-mark-112.png" width="56" height="56" alt=""></picture>
+    <div class="brand-name"><b>Dweller <em>Campaign</em></b><span>Your step-by-step guide to running for office</span></div>
+  </div>
   <div class="prefs">
     <label for="lvl">Running for<select id="lvl"><option value="local">Local office</option><option value="state">State office</option><option value="federal">Federal office</option></select></label>
     <label for="state">In<select id="state"></select></label>
