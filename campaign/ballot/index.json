@@ -1,16 +1,16 @@
 {
- "built": "2026-12-04T19:11:35.607Z",
- "today": "2026-12-04",
+ "built": "2026-12-05T18:48:06.346Z",
+ "today": "2026-12-05",
  "cycles": [
   2026,
   2028
  ],
  "fetched": {
-  "civic_elections": "2026-12-04T19:11:34.927Z",
-  "civic_voterinfo": "2026-12-04T19:11:35.607Z",
-  "fec_races": "2026-12-04T19:11:34.587Z",
-  "fec_dates": "2026-12-04T19:11:34.685Z",
-  "fec_reports": "2026-12-04T19:11:34.789Z"
+  "civic_elections": "2026-12-05T18:48:05.424Z",
+  "civic_voterinfo": "2026-12-05T18:48:06.345Z",
+  "fec_races": "2026-12-05T18:48:05.117Z",
+  "fec_dates": "2026-12-05T18:48:05.214Z",
+  "fec_reports": "2026-12-05T18:48:05.325Z"
  },
  "src": {
   "fec_races": {
@@ -111,9 +111,9 @@
   "DE": {
    "name": "Delaware",
    "offices": 4,
-   "elections": 0,
+   "elections": 1,
    "contests": 0,
-   "next": null,
+   "next": "2026-12-08",
    "state_office": false
   },
   "DC": {
