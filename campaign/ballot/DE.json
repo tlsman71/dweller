@@ -1,7 +1,7 @@
 {
  "state": "DE",
  "name": "Delaware",
- "built": "2026-12-08T21:57:55.708Z",
+ "built": "2026-12-10T00:57:06.506Z",
  "cycles": [
   2026,
   2028
@@ -44,23 +44,9 @@
    "src": "fec_races"
   }
  ],
- "elections": [
-  {
-   "date": "2026-12-08",
-   "what": "New Castle County, Delaware Special Election - Council District 10",
-   "civic_id": "12062",
-   "division": "ocd-division/country:us/state:de",
-   "state": "DE",
-   "level": "state",
-   "src": "civic_elections"
-  }
- ],
+ "elections": [],
  "contests": [],
- "contests_for": {
-  "date": "2026-12-08",
-  "name": "New Castle County, Delaware Special Election - Council District 10",
-  "civic_id": "12062"
- },
+ "contests_for": null,
  "filing": [
   {
    "level": "federal",
@@ -105,21 +91,5 @@
    "src": "usagov"
   }
  },
- "voterinfo": {
-  "status": 200,
-  "election": {
-   "date": "2026-12-08",
-   "name": "New Castle County, Delaware Special Election - Council District 10",
-   "civic_id": "12062"
-  },
-  "state_office": null,
-  "local_office": null,
-  "contests": [],
-  "sources": [
-   {
-    "name": "Voting Information Project",
-    "official": true
-   }
-  ]
- }
+ "voterinfo": null
 }

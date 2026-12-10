@@ -1,7 +1,7 @@
 {
  "state": "AR",
  "name": "Arkansas",
- "built": "2026-12-08T21:57:55.708Z",
+ "built": "2026-12-10T00:57:06.506Z",
  "cycles": [
   2026,
   2028
@@ -98,9 +98,23 @@
    "src": "fec_races"
   }
  ],
- "elections": [],
+ "elections": [
+  {
+   "date": "2026-12-15",
+   "what": "Arkansas Special General Election - State Senate District 18",
+   "civic_id": "12020",
+   "division": "ocd-division/country:us/state:ar",
+   "state": "AR",
+   "level": "state",
+   "src": "civic_elections"
+  }
+ ],
  "contests": [],
- "contests_for": null,
+ "contests_for": {
+  "date": "2026-12-15",
+  "name": "Arkansas Special General Election - State Senate District 18",
+  "civic_id": "12020"
+ },
  "filing": [
   {
    "level": "federal",
@@ -137,7 +151,9 @@
   }
  ],
  "election_offices": {
-  "state": null,
+  "state": {
+   "name": "Leslie Bellamy"
+  },
   "local": null,
   "ask": {
    "name": "Arkansas election office (find it on USA.gov)",
@@ -145,5 +161,23 @@
    "src": "usagov"
   }
  },
- "voterinfo": null
+ "voterinfo": {
+  "status": 200,
+  "election": {
+   "date": "2026-12-15",
+   "name": "Arkansas Special General Election - State Senate District 18",
+   "civic_id": "12020"
+  },
+  "state_office": {
+   "name": "Leslie Bellamy"
+  },
+  "local_office": null,
+  "contests": [],
+  "sources": [
+   {
+    "name": "Voting Information Project",
+    "official": true
+   }
+  ]
+ }
 }
