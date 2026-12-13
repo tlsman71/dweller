@@ -1,16 +1,16 @@
 {
- "built": "2026-12-12T03:26:38.570Z",
- "today": "2026-12-12",
+ "built": "2026-12-13T02:02:43.228Z",
+ "today": "2026-12-13",
  "cycles": [
   2026,
   2028
  ],
  "fetched": {
-  "civic_elections": "2026-12-12T03:26:37.839Z",
-  "civic_voterinfo": "2026-12-12T03:26:38.570Z",
-  "fec_races": "2026-12-12T03:26:37.660Z",
-  "fec_dates": "2026-12-12T03:26:37.718Z",
-  "fec_reports": "2026-12-12T03:26:37.778Z"
+  "civic_elections": "2026-12-13T02:02:42.932Z",
+  "civic_voterinfo": "2026-12-13T02:02:43.228Z",
+  "fec_races": "2026-12-13T02:02:42.659Z",
+  "fec_dates": "2026-12-13T02:02:42.759Z",
+  "fec_reports": "2026-12-13T02:02:42.864Z"
  },
  "src": {
   "fec_races": {
@@ -199,10 +199,10 @@
   "LA": {
    "name": "Louisiana",
    "offices": 14,
-   "elections": 3,
+   "elections": 0,
    "contests": 0,
-   "next": "2026-12-12",
-   "state_office": true
+   "next": null,
+   "state_office": false
   },
   "ME": {
    "name": "Maine",
@@ -399,9 +399,9 @@
   "TX": {
    "name": "Texas",
    "offices": 76,
-   "elections": 1,
+   "elections": 0,
    "contests": 0,
-   "next": "2026-12-12",
+   "next": null,
    "state_office": false
   },
   "UT": {
