@@ -1,16 +1,16 @@
 {
- "built": "2026-12-16T04:46:24.743Z",
+ "built": "2026-12-16T19:56:40.593Z",
  "today": "2026-12-16",
  "cycles": [
   2026,
   2028
  ],
  "fetched": {
-  "civic_elections": "2026-12-16T04:46:24.743Z",
-  "civic_voterinfo": "2026-12-16T04:46:24.743Z",
-  "fec_races": "2026-12-16T04:46:24.357Z",
-  "fec_dates": "2026-12-16T04:46:24.438Z",
-  "fec_reports": "2026-12-16T04:46:24.528Z"
+  "civic_elections": "2026-12-16T19:56:40.593Z",
+  "civic_voterinfo": "2026-12-16T19:56:40.593Z",
+  "fec_races": "2026-12-16T19:56:40.228Z",
+  "fec_dates": "2026-12-16T19:56:40.350Z",
+  "fec_reports": "2026-12-16T19:56:40.475Z"
  },
  "src": {
   "fec_races": {
@@ -78,7 +78,7 @@
   },
   "AR": {
    "name": "Arkansas",
-   "offices": 10,
+   "offices": 9,
    "elections": 0,
    "contests": 0,
    "next": null,
@@ -86,7 +86,7 @@
   },
   "CA": {
    "name": "California",
-   "offices": 104,
+   "offices": 105,
    "elections": 0,
    "contests": 0,
    "next": null,
@@ -126,7 +126,7 @@
   },
   "FL": {
    "name": "Florida",
-   "offices": 59,
+   "offices": 57,
    "elections": 0,
    "contests": 0,
    "next": null,
@@ -158,7 +158,7 @@
   },
   "IL": {
    "name": "Illinois",
-   "offices": 34,
+   "offices": 35,
    "elections": 0,
    "contests": 0,
    "next": null,
@@ -174,7 +174,7 @@
   },
   "IA": {
    "name": "Iowa",
-   "offices": 10,
+   "offices": 11,
    "elections": 0,
    "contests": 0,
    "next": null,
@@ -182,7 +182,7 @@
   },
   "KS": {
    "name": "Kansas",
-   "offices": 11,
+   "offices": 10,
    "elections": 0,
    "contests": 0,
    "next": null,
@@ -198,7 +198,7 @@
   },
   "LA": {
    "name": "Louisiana",
-   "offices": 14,
+   "offices": 15,
    "elections": 0,
    "contests": 0,
    "next": null,
@@ -246,7 +246,7 @@
   },
   "MS": {
    "name": "Mississippi",
-   "offices": 9,
+   "offices": 10,
    "elections": 0,
    "contests": 0,
    "next": null,
@@ -278,7 +278,7 @@
   },
   "NV": {
    "name": "Nevada",
-   "offices": 9,
+   "offices": 8,
    "elections": 0,
    "contests": 0,
    "next": null,
@@ -334,7 +334,7 @@
   },
   "OH": {
    "name": "Ohio",
-   "offices": 32,
+   "offices": 33,
    "elections": 0,
    "contests": 0,
    "next": null,
@@ -342,7 +342,7 @@
   },
   "OK": {
    "name": "Oklahoma",
-   "offices": 13,
+   "offices": 12,
    "elections": 0,
    "contests": 0,
    "next": null,
@@ -358,7 +358,7 @@
   },
   "PA": {
    "name": "Pennsylvania",
-   "offices": 35,
+   "offices": 36,
    "elections": 0,
    "contests": 0,
    "next": null,
@@ -374,7 +374,7 @@
   },
   "SC": {
    "name": "South Carolina",
-   "offices": 17,
+   "offices": 16,
    "elections": 0,
    "contests": 0,
    "next": null,
@@ -430,7 +430,7 @@
   },
   "WA": {
    "name": "Washington",
-   "offices": 21,
+   "offices": 22,
    "elections": 0,
    "contests": 0,
    "next": null,
@@ -438,7 +438,7 @@
   },
   "WV": {
    "name": "West Virginia",
-   "offices": 6,
+   "offices": 5,
    "elections": 0,
    "contests": 0,
    "next": null,
@@ -446,7 +446,7 @@
   },
   "WI": {
    "name": "Wisconsin",
-   "offices": 17,
+   "offices": 16,
    "elections": 0,
    "contests": 0,
    "next": null,

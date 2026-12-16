@@ -1,7 +1,7 @@
 {
  "state": "FL",
  "name": "Florida",
- "built": "2026-12-16T04:46:24.743Z",
+ "built": "2026-12-16T19:56:40.593Z",
  "cycles": [
   2026,
   2028
@@ -29,27 +29,9 @@
    "level": "federal",
    "office": "U.S. House",
    "office_code": "H",
-   "district": "02",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/FL/02/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
    "district": "03",
    "cycle": 2026,
    "url": "https://www.fec.gov/data/elections/house/FL/03/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "04",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/FL/04/2026/",
    "src": "fec_races"
   },
   {
