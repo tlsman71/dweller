@@ -1,16 +1,16 @@
 {
- "built": "2026-12-15T07:43:51.061Z",
- "today": "2026-12-15",
+ "built": "2026-12-16T04:46:24.743Z",
+ "today": "2026-12-16",
  "cycles": [
   2026,
   2028
  ],
  "fetched": {
-  "civic_elections": "2026-12-15T07:43:50.629Z",
-  "civic_voterinfo": "2026-12-15T07:43:51.060Z",
-  "fec_races": "2026-12-15T07:43:50.200Z",
-  "fec_dates": "2026-12-15T07:43:50.287Z",
-  "fec_reports": "2026-12-15T07:43:50.398Z"
+  "civic_elections": "2026-12-16T04:46:24.743Z",
+  "civic_voterinfo": "2026-12-16T04:46:24.743Z",
+  "fec_races": "2026-12-16T04:46:24.357Z",
+  "fec_dates": "2026-12-16T04:46:24.438Z",
+  "fec_reports": "2026-12-16T04:46:24.528Z"
  },
  "src": {
   "fec_races": {
@@ -79,10 +79,10 @@
   "AR": {
    "name": "Arkansas",
    "offices": 10,
-   "elections": 1,
+   "elections": 0,
    "contests": 0,
-   "next": "2026-12-15",
-   "state_office": true
+   "next": null,
+   "state_office": false
   },
   "CA": {
    "name": "California",
