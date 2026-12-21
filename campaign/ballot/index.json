@@ -1,16 +1,16 @@
 {
- "built": "2026-12-20T15:42:27.675Z",
- "today": "2026-12-20",
+ "built": "2026-12-21T19:50:22.730Z",
+ "today": "2026-12-21",
  "cycles": [
   2026,
   2028
  ],
  "fetched": {
-  "civic_elections": "2026-12-20T15:42:27.675Z",
-  "civic_voterinfo": "2026-12-20T15:42:27.675Z",
-  "fec_races": "2026-12-20T15:42:27.399Z",
-  "fec_dates": "2026-12-20T15:42:27.489Z",
-  "fec_reports": "2026-12-20T15:42:27.590Z"
+  "civic_elections": "2026-12-21T19:50:22.730Z",
+  "civic_voterinfo": "2026-12-21T19:50:22.730Z",
+  "fec_races": "2026-12-21T19:50:22.344Z",
+  "fec_dates": "2026-12-21T19:50:22.425Z",
+  "fec_reports": "2026-12-21T19:50:22.526Z"
  },
  "src": {
   "fec_races": {
@@ -462,15 +462,6 @@
   }
  },
  "federal_reports": [
-  {
-   "date": "2026-12-20",
-   "level": "federal",
-   "report_type": "M12",
-   "what": "DECEMBER MONTHLY",
-   "year": 2026,
-   "scope": "some",
-   "src": "fec_reports"
-  },
   {
    "date": "2026-12-31",
    "level": "federal",
