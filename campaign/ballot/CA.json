@@ -1,480 +1,12 @@
 {
  "state": "CA",
  "name": "California",
- "built": "2026-12-31T17:56:20.634Z",
+ "built": "2027-01-01T18:16:55.388Z",
  "cycles": [
-  2026,
-  2028
+  2028,
+  2030
  ],
  "offices": [
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "01",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/01/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "02",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/02/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "03",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/03/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "04",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/04/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "05",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/05/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "06",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/06/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "07",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/07/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "08",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/08/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "09",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/09/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "10",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/10/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "11",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/11/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "12",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/12/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "13",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/13/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "14",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/14/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "15",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/15/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "16",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/16/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "17",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/17/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "18",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/18/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "19",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/19/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "20",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/20/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "21",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/21/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "22",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/22/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "23",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/23/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "24",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/24/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "25",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/25/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "26",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/26/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "27",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/27/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "28",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/28/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "29",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/29/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "30",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/30/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "31",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/31/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "32",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/32/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "33",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/33/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "34",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/34/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "35",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/35/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "36",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/36/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "37",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/37/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "38",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/38/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "39",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/39/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "40",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/40/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "41",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/41/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "42",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/42/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "43",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/43/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "44",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/44/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "45",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/45/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "46",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/46/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "47",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/47/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "48",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/48/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "49",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/49/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "50",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/50/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "51",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/51/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "52",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/CA/52/2026/",
-   "src": "fec_races"
-  },
   {
    "level": "federal",
    "office": "President",
@@ -950,6 +482,483 @@
    "district": "52",
    "cycle": 2028,
    "url": "https://www.fec.gov/data/elections/house/CA/52/2028/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. Senate",
+   "office_code": "S",
+   "district": null,
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/senate/CA/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "01",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/01/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "02",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/02/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "03",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/03/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "04",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/04/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "05",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/05/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "06",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/06/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "07",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/07/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "08",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/08/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "09",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/09/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "10",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/10/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "11",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/11/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "12",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/12/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "13",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/13/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "14",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/14/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "15",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/15/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "16",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/16/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "17",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/17/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "18",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/18/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "19",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/19/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "20",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/20/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "21",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/21/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "22",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/22/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "23",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/23/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "24",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/24/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "25",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/25/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "26",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/26/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "27",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/27/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "28",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/28/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "29",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/29/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "30",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/30/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "31",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/31/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "32",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/32/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "33",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/33/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "34",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/34/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "35",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/35/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "36",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/36/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "37",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/37/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "38",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/38/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "39",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/39/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "40",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/40/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "41",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/41/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "42",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/42/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "43",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/43/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "44",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/44/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "45",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/45/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "46",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/46/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "47",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/47/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "48",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/48/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "49",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/49/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "50",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/50/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "51",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/51/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "52",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/CA/52/2030/",
    "src": "fec_races"
   }
  ],

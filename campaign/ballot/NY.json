@@ -1,237 +1,12 @@
 {
  "state": "NY",
  "name": "New York",
- "built": "2026-12-31T17:56:20.634Z",
+ "built": "2027-01-01T18:16:55.388Z",
  "cycles": [
-  2026,
-  2028
+  2028,
+  2030
  ],
  "offices": [
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "01",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/01/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "03",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/03/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "04",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/04/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "05",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/05/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "06",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/06/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "07",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/07/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "08",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/08/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "09",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/09/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "10",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/10/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "11",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/11/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "12",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/12/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "13",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/13/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "14",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/14/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "15",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/15/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "16",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/16/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "17",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/17/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "18",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/18/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "19",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/19/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "20",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/20/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "21",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/21/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "22",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/22/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "23",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/23/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "24",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/24/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "25",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/25/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "26",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/NY/26/2026/",
-   "src": "fec_races"
-  },
   {
    "level": "federal",
    "office": "President",
@@ -473,6 +248,240 @@
    "district": "26",
    "cycle": 2028,
    "url": "https://www.fec.gov/data/elections/house/NY/26/2028/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. Senate",
+   "office_code": "S",
+   "district": null,
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/senate/NY/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "01",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/01/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "03",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/03/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "04",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/04/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "05",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/05/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "06",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/06/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "07",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/07/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "08",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/08/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "09",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/09/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "10",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/10/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "11",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/11/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "12",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/12/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "13",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/13/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "14",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/14/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "15",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/15/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "16",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/16/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "17",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/17/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "18",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/18/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "19",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/19/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "20",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/20/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "21",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/21/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "22",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/22/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "23",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/23/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "24",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/24/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "25",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/25/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "26",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/NY/26/2030/",
    "src": "fec_races"
   }
  ],

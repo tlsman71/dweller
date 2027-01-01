@@ -1,363 +1,12 @@
 {
  "state": "TX",
  "name": "Texas",
- "built": "2026-12-31T17:56:20.634Z",
+ "built": "2027-01-01T18:16:55.388Z",
  "cycles": [
-  2026,
-  2028
+  2028,
+  2030
  ],
  "offices": [
-  {
-   "level": "federal",
-   "office": "U.S. Senate",
-   "office_code": "S",
-   "district": null,
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/senate/TX/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "01",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/01/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "02",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/02/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "03",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/03/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "04",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/04/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "05",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/05/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "06",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/06/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "07",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/07/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "08",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/08/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "09",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/09/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "10",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/10/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "11",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/11/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "12",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/12/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "13",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/13/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "14",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/14/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "15",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/15/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "16",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/16/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "17",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/17/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "18",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/18/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "19",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/19/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "20",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/20/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "21",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/21/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "22",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/22/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "23",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/23/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "24",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/24/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "25",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/25/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "26",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/26/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "27",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/27/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "28",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/28/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "29",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/29/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "30",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/30/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "31",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/31/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "32",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/32/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "33",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/33/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "34",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/34/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "35",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/35/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "36",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/36/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "37",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/37/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "38",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/TX/38/2026/",
-   "src": "fec_races"
-  },
   {
    "level": "federal",
    "office": "President",
@@ -698,6 +347,357 @@
    "district": "38",
    "cycle": 2028,
    "url": "https://www.fec.gov/data/elections/house/TX/38/2028/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. Senate",
+   "office_code": "S",
+   "district": null,
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/senate/TX/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "01",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/01/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "02",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/02/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "03",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/03/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "04",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/04/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "05",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/05/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "06",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/06/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "07",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/07/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "08",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/08/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "09",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/09/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "10",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/10/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "11",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/11/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "12",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/12/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "13",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/13/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "14",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/14/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "15",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/15/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "16",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/16/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "17",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/17/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "18",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/18/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "19",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/19/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "20",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/20/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "21",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/21/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "22",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/22/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "23",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/23/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "24",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/24/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "25",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/25/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "26",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/26/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "27",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/27/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "28",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/28/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "29",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/29/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "30",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/30/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "31",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/31/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "32",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/32/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "33",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/33/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "34",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/34/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "35",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/35/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "36",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/36/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "37",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/37/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "38",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/TX/38/2030/",
    "src": "fec_races"
   }
  ],

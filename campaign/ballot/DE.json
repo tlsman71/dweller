@@ -1,30 +1,12 @@
 {
  "state": "DE",
  "name": "Delaware",
- "built": "2026-12-31T17:56:20.634Z",
+ "built": "2027-01-01T18:16:55.388Z",
  "cycles": [
-  2026,
-  2028
+  2028,
+  2030
  ],
  "offices": [
-  {
-   "level": "federal",
-   "office": "U.S. Senate",
-   "office_code": "S",
-   "district": null,
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/senate/DE/2026/",
-   "src": "fec_races"
-  },
-  {
-   "level": "federal",
-   "office": "U.S. House",
-   "office_code": "H",
-   "district": "00",
-   "cycle": 2026,
-   "url": "https://www.fec.gov/data/elections/house/DE/00/2026/",
-   "src": "fec_races"
-  },
   {
    "level": "federal",
    "office": "President",
@@ -41,6 +23,24 @@
    "district": "00",
    "cycle": 2028,
    "url": "https://www.fec.gov/data/elections/house/DE/00/2028/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. Senate",
+   "office_code": "S",
+   "district": null,
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/senate/DE/2030/",
+   "src": "fec_races"
+  },
+  {
+   "level": "federal",
+   "office": "U.S. House",
+   "office_code": "H",
+   "district": "00",
+   "cycle": 2030,
+   "url": "https://www.fec.gov/data/elections/house/DE/00/2030/",
    "src": "fec_races"
   }
  ],
